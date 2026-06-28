@@ -22,3 +22,9 @@ When the site loads people data, records in `people/` override matching entries 
 4. After merge, bump the submodule pointer in `rl-site`.
 
 Use `_template.md` in each folder as the starting point for new records.
+
+## License
+
+Content in this repository is licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](./LICENSE),
+[CLA.md](./CLA.md), and [CONTRIBUTING.md](./CONTRIBUTING.md).
