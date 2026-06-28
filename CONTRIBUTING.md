@@ -5,9 +5,12 @@ Thank you for helping improve people and author data for
 
 ## License and contributor agreement
 
+Before submitting a contribution, read and agree to
+[CLA.md](./CLA.md).
+
 - Repository content is licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [LICENSE](./LICENSE)).
-- By opening a pull request, you agree to the
+- By opening a pull request, you certify that you accept the
   [Contributor License Agreement](./CLA.md).
 
 ## Workflow

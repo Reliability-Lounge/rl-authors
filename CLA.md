@@ -12,8 +12,9 @@ Contribution.
 
 "You" means the individual or legal entity submitting the Contribution.
 
-"Reliability Lounge" means Reliability Lounge and its parent organizations,
-subsidiaries, successors, assigns, and entities under common control.
+"Reliability Lounge" means Reliability Lounge and its successors, assigns,
+parent organizations, subsidiaries, affiliates, and entities under common
+control.
 
 ## 2. Grant of rights
 
