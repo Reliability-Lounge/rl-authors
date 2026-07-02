@@ -2,7 +2,7 @@
 name: "Aditya Singh"
 slug: "aditya-singh"
 role: "Founder, ClyrisAI"
-roleShort: "Founder"
+roleShort: "Founder, ClyrisAI"
 group: "guests"
 image: "aditya-singh.png"
 affiliations:

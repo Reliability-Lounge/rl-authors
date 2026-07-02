@@ -1,8 +1,11 @@
 ---
 name: "Matt McGowan"
 slug: "matt-mcgowan"
-role: "Founder"
-roleShort: "Founder"
+role: |-
+  Founder @ NullorNaN
+  Reliability Lounge
+  Co-Founder @OUR+'R
+roleShort: "Founder @ NullorNaN · Reliability Lounge · Co-Founder @OUR+'R"
 group: "founders"
 image: "matt.webp"
 affiliations:
